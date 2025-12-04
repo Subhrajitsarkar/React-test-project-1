@@ -1,0 +1,131 @@
+:root {
+    --max-width: 1200px;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #fff;
+}
+
+.app {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header centered like screenshot */
+.header {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.centered-sub {
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    font-size: 14px;
+}
+
+/* layout grid: left form, center whitespace, right whitespace */
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+/* left column containing form + list */
+.left-col {
+    grid-column: 1 / 2;
+}
+
+.center-col {
+    grid-column: 2 / 3;
+}
+
+.right-col {
+    grid-column: 3 / 4;
+}
+
+/* form */
+.form {
+    display: block;
+    width: 240px;
+    margin-left: 0;
+}
+
+.form-row {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.form-row label {
+    width: 70px;
+    font-size: 14px;
+}
+
+.form-row input {
+    flex: 1;
+    padding: 4px 6px;
+    font-size: 14px;
+}
+
+/* actions */
+.form-actions {
+    margin-top: 4px;
+}
+
+button {
+    cursor: pointer;
+    padding: 4px 8px;
+    font-size: 13px;
+    border: 1px solid #666;
+    background: #f2f2f2;
+    border-radius: 3px;
+}
+
+button.muted {
+    margin-left: 6px;
+    background: #eee;
+    border-color: #999;
+}
+
+/* list */
+.pw-list {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 6px;
+}
+
+.pw-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+.pw-title {
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+.small-btn {
+    padding: 2px 6px;
+    font-size: 12px;
+    margin-left: 4px;
+}
